@@ -15,7 +15,7 @@
 | **卸载残留** | **零残留** | 内置彻底卸载，一键清空插件、配置、快捷方式与程序本体 |
 
 ## 立即下载
-- 前往 [**Releases 最新版本页面**](https://github.com/kpy-too/KpyDock/releases/latest) 下载 `KpyDock-v1.0.0-win64.zip`（推荐）或单文件 `KpyDock.exe`。
+- 前往 [**Releases 最新版本页面**](https://github.com/kpy-too/KpyDock/releases/latest) 下载 `KpyDock-v1.0.1-win64.zip`（推荐）或单文件 `KpyDock.exe`。
 
 ## 核心亮点
 
@@ -46,7 +46,7 @@
   - 内置一键下载的是官方 TranslucentTB 便携版，**仅支持 Windows 11**，且需系统已安装 [VC++ 2015–2022 x64 运行库](https://aka.ms/vs/17/release/vc_redist.x64.exe)。
   - Windows 10 用户可正常使用 KpyDock 全部核心功能；如需任务栏透明，建议通过 Microsoft Store 单独安装 TranslucentTB 官方商店版。
 
-## 当前版本校验（v1.0.0）
+## 当前版本校验（v1.0.1）
 - **文件名**：`KpyDock.exe`
-- **文件大小**：`823,808 字节`（约 805 KB）
-- **SHA256**：`DE3364B87D324C46FDCC9C4EACF42D02CC3BD2EC01EFD2ADB0A94AD22B51D3AF`
+- **文件大小**：`828,416 字节`（约 805 KB）
+- **SHA256**：`FC72CB18FC09A006596D2C35A99BCF2B4DFF558D0E4D8A95ADF6695D02590345`
