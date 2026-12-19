@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "url": "https://github.com/kpy-too/KpyDock/releases/latest",
-  "notes": "KpyDock v1.0.0 正式版发布。"
+  "notes": "KpyDock v1.0.1 正式版发布。修复 NVIDIA Overlay 等覆盖层导致 Dock 误隐藏；修复战网等启动器类应用不亮白点。"
 }
