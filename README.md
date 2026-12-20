@@ -46,7 +46,7 @@
   - 内置一键下载的是官方 TranslucentTB 便携版，**仅支持 Windows 11**，且需系统已安装 [VC++ 2015–2022 x64 运行库](https://aka.ms/vs/17/release/vc_redist.x64.exe)。
   - Windows 10 用户可正常使用 KpyDock 全部核心功能；如需任务栏透明，建议通过 Microsoft Store 单独安装 TranslucentTB 官方商店版。
 
-## 当前版本校验（v1.0.1）
+## 当前版本校验（v1.0.2）
 - **文件名**：`KpyDock.exe`
-- **文件大小**：`828,416 字节`（约 805 KB）
-- **SHA256**：`FC72CB18FC09A006596D2C35A99BCF2B4DFF558D0E4D8A95ADF6695D02590345`
+- **文件大小**：`837,632 字节`（818 KB）
+- **SHA256**：`D5768A3EAB925D6A93A0089C1880250F1EB5CF5DDC7E2B9CB740A4C8F41B1CCC`
