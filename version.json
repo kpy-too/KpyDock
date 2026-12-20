@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "url": "https://github.com/kpy-too/KpyDock/releases/latest",
-  "notes": "KpyDock v1.0.1 正式版发布。修复 NVIDIA Overlay 等覆盖层导致 Dock 误隐藏；修复战网等启动器类应用不亮白点。"
+  "notes": "抽屉扫描全量同步防残留，桌面严格单层扫描，可选包含桌面普通文件与文件夹；允许普通窗口覆盖 Dock 并适配 Win+D；分段栏支持右键删除与图标右键统一单次添加。"
 }
