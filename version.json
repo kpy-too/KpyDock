@@ -1,5 +1,7 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/kpy-too/KpyDock/releases/latest",
-  "notes": "抽屉扫描全量同步防残留，桌面严格单层扫描，可选包含桌面普通文件与文件夹；允许普通窗口覆盖 Dock 并适配 Win+D；分段栏支持右键删除与图标右键统一单次添加。"
+  "version": "1.0.3",
+  "url": "https://github.com/kpy-too/KpyDock/releases/tag/v1.0.3",
+  "notes": "全新双胶囊任务栏、独立设置窗口、运行中应用与实时窗口预览、液态玻璃自定义、抽屉滑动翻页及彻底卸载完善。",
+  "download_url": "https://github.com/kpy-too/KpyDock/releases/download/v1.0.3/KpyDock.exe",
+  "sha256": "C43EEDAA1A3E02DB7A12BD787EDDDFB3C3257B58D1609C60E1710B8B558D4F0C"
 }
